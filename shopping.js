@@ -1,5 +1,5 @@
 // let cart =  [];
-let cart = JSON.parse(localStorage.getItem('item')) || [];
+let cart = JSON.parse(localStorage.getItem("item")) || [];
 
 // let getItem = JSON.parse(localStorage.getItem('item'));
 
@@ -18,7 +18,7 @@ function addItem() {
   } else {
     alertBox.innerHTML = "";
     cart.push(input);
-    localStorage.setItem('item', JSON.stringify(cart))
+    localStorage.setItem("item", JSON.stringify(cart));
     document.getElementById("input").value = "";
 
     displayItem();
@@ -57,7 +57,7 @@ function deleteItem() {
   }
 
   cart.splice(-1, 1);
-  localStorage.setItem('item', JSON.stringify(cart));
+  localStorage.setItem("item", JSON.stringify(cart));
   displayItem();
 }
 
@@ -74,7 +74,7 @@ function deleteAll() {
   }
 
   cart = [];
-  localStorage.setItem('item', JSON.stringify(cart));
+  localStorage.setItem("item", JSON.stringify(cart));
   displayItem();
 }
 
@@ -83,7 +83,7 @@ function removeItem(i) {
 
   if (check) {
     cart.splice(i, 1);
-    localStorage.setItem('item', JSON.stringify(cart));
+    localStorage.setItem("item", JSON.stringify(cart));
     displayItem();
   }
 }
