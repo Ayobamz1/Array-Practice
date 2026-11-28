@@ -68,7 +68,7 @@ function deleteAll() {
     return;
   }
 
-  if (cart.length == 0) {
+  if (cart.length === 0) {
     alert("There is nothing to delete");
     return;
   }
